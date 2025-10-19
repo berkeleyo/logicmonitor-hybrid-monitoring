@@ -60,23 +60,24 @@ flowchart LR
 
 ```mermaid
 graph TD
-    subgraph On‑Prem
-        HV1[Hyper‑V Host(s)] -->|WMI/Agent| COLLECTOR1[LM Collector/Agent]
+    subgraph OnPrem["On Prem"]
+        HV1["Hyper-V Host(s)"] -->|WMI/Agent| COLLECTOR1["LM Collector/Agent"]
     end
 
     subgraph AWS
-        EC2[EC2 Instances] -->|CloudWatch + API| LMAWS[LM AWS Integration]
+        EC2["EC2 Instances"] -->|CloudWatch + API| LMAWS["LM AWS Integration"]
     end
 
     subgraph GCP
-        GCE[GCE VMs] -->|Cloud Monitoring API| LMGCP[LM GCP Integration]
+        GCE["GCE VMs"] -->|Cloud Monitoring API| LMGCP["LM GCP Integration"]
     end
 
-    COLLECTOR1 --> LM[LogicMonitor SaaS]
+    COLLECTOR1 --> LM["LogicMonitor SaaS"]
     LMAWS --> LM
     LMGCP --> LM
 
-    LM -->|Alerts| ONCALL[On‑call/ITSM]
+    LM -->|Alerts| ONCALL["On-call / ITSM"]
+
 ```
 
 ---
