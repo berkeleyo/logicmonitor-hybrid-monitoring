@@ -1,0 +1,33 @@
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Python/node caches
+__pycache__/
+*.pyc
+node_modules/
+
+# Archives & local artifacts
+*.zip
+*.log
+
+# Sensitive files (never commit)
+*.pem
+*.key
+*.pfx
+*.p12
+*.crt
+*.der
+*.cer
+*.kubeconfig
+*.ovpn
+*.tfstate
+*.tfstate.*
+.env
+.env.*
+secrets.*
+*.json.key

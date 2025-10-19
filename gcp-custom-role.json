@@ -1,0 +1,12 @@
+{
+  "title": "LogicMonitorReadOnly",
+  "description": "Read-only role for LogicMonitor to access metrics and inventory",
+  "stage": "GA",
+  "includedPermissions": [
+    "compute.instances.get",
+    "compute.instances.list",
+    "compute.zones.list",
+    "monitoring.timeSeries.list",
+    "resourcemanager.projects.get"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Prod-Compute",
+  "description": "Production compute resources (Hyper-V, EC2, GCE)",
+  "disableAlerting": false,
+  "appliesTo": "isWindows() || system.aws.accountId || system.gcp.project",
+  "parentId": 1
+}
